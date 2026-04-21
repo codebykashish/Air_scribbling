@@ -1,0 +1,21 @@
+        8             ← INDEX TIP (our pen!)
+        |
+        7
+        |
+        6             ← INDEX PIP (check if finger up)
+        |
+        5
+       /|\
+      / | \
+    4   |   12        ← MIDDLE TIP
+    |   |   |
+    3   |   11
+    |   0   |
+    2       10        ← MIDDLE PIP
+     \     /
+      \   /
+       \ /
+        0             ← WRIST
+
+Total: 21 landmarks (0-20)
+Each has x, y, z coordinates
